@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box">
+    <h1>Student Grade Calculator</h1>
+    <p>Enter marks for five subjects (0–100).</p>
+    <form id="gradeForm">
+        <input id="m1" type="number" min="0" max="100" placeholder="Subject 1" required>
+        <input id="m2" type="number" min="0" max="100" placeholder="Subject 2" required>
+        <input id="m3" type="number" min="0" max="100" placeholder="Subject 3" required>
+        <input id="m4" type="number" min="0" max="100" placeholder="Subject 4" required>
+        <input id="m5" type="number" min="0" max="100" placeholder="Subject 5" required>
+        <button type="submit">Calculate</button>
+    </form>
+    <div id="result"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: linear-gradient(135deg, #e9f2ff, #f7f9fc); }
+.container { width: min(850px, 92%); margin: 25px auto; background: white; padding: 28px; border-radius: 16px; box-shadow: 0 8px 30px #0002; }
+h1 { text-align: center; color: #164a7b; margin-bottom: 5px; }
+.subtitle { text-align: center; color: #666; }
+.college-img { display: block; width: 100%; max-height: 180px; object-fit: cover; margin: 18px 0; border-radius: 12px; }
+fieldset { border: 1px solid #cbd7e3; border-radius: 10px; padding: 18px; margin: 18px 0; }
+legend { font-weight: bold; color: #164a7b; padding: 0 8px; }
+label { display: block; margin: 10px 0 6px; font-weight: 600; }
+input, select, textarea { width: 100%; padding: 11px; border: 1px solid #b9c6d3; border-radius: 7px; font-size: 15px; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #74a9df; }
+.inline { display: flex; gap: 20px; flex-wrap: wrap; }
+.inline label, .terms { font-weight: normal; }
+.inline input, .terms input { width: auto; }
+button { width: 100%; padding: 13px; border: 0; border-radius: 8px; background: #164a7b; color: white; font-size: 16px; cursor: pointer; }
+button:hover { background: #0e365c; }
+#message { text-align: center; font-weight: bold; }
+.media-box { margin-top: 25px; padding: 18px; background: #f4f8fc; border-radius: 10px; }
+audio { width: 100%; margin-top: 12px; }
+@media (max-width: 600px) { .container { padding: 18px; } .inline { gap: 8px; flex-direction: column; } }

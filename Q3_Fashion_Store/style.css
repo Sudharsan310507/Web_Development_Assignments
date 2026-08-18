@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f7f4ef; color: #242424; }
+header { background: #151515; color: white; position: sticky; top: 0; z-index: 10; }
+nav { max-width: 1100px; margin: auto; padding: 18px 20px; display: flex; gap: 25px; align-items: center; }
+nav a { color: white; text-decoration: none; }
+.logo { margin-right: auto; font-weight: bold; letter-spacing: 2px; }
+.hero { min-height: 470px; display: flex; align-items: center; padding: 50px max(7%, 25px); background: linear-gradient(110deg, #e9d8c3, #f7f4ef 60%, #d5dbe1); border-bottom: 6px solid #151515; }
+.hero div { max-width: 620px; animation: slideIn 1s ease; }
+.tag { letter-spacing: 4px; font-weight: bold; }
+h1 { font-size: clamp(42px, 7vw, 80px); line-height: .95; margin: 15px 0; text-shadow: 3px 3px #ffffff; }
+.btn, button { display: inline-block; background: #151515; color: white; border: 0; padding: 12px 20px; text-decoration: none; border-radius: 5px; cursor: pointer; }
+.products { max-width: 1100px; margin: auto; padding: 55px 20px; }
+.products h2, .about h2 { font-size: 34px; }
+.product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.product-grid article { background: white; padding: 14px; border: 1px solid #ddd; transition: transform .3s, box-shadow .3s; }
+.product-grid article:hover { transform: translateY(-8px); box-shadow: 0 12px 25px #0002; }
+.product-img { height: 230px; display: grid; place-items: center; font-weight: bold; letter-spacing: 2px; }
+.p1 { background: #d8c4b0; } .p2 { background: #b9c8d4; } .p3 { background: #d0c5d6; } .p4 { background: #c8d0b8; }
+.about { padding: 60px 20px; text-align: center; background: #151515; color: white; }
+.about p { max-width: 650px; margin: auto; }
+footer { padding: 25px; text-align: center; }
+@keyframes slideIn { from { opacity: 0; transform: translateX(-35px); } to { opacity: 1; transform: translateX(0); } }
+@media (max-width: 850px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { nav { gap: 10px; font-size: 13px; } .product-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350">
+<rect width="1200" height="350" fill="#dcecff"/>
+<rect x="170" y="100" width="860" height="180" rx="12" fill="#ffffff" stroke="#164a7b" stroke-width="8"/>
+<polygon points="130,100 1070,100 600,30" fill="#164a7b"/>
+<rect x="530" y="170" width="140" height="110" fill="#164a7b"/>
+<text x="600" y="150" text-anchor="middle" font-family="Arial" font-size="38" fill="#164a7b">COLLEGE CAMPUS</text>
+<text x="600" y="235" text-anchor="middle" font-family="Arial" font-size="25" fill="white">ADMISSIONS</text>
+</svg>

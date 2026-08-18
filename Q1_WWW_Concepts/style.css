@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #eef3f8; color: #17202a; line-height: 1.6; }
+header { background: #173b63; color: white; text-align: center; padding: 30px 15px; }
+main { max-width: 1000px; margin: auto; padding: 20px; }
+.card { background: white; margin: 18px 0; padding: 22px; border-radius: 12px; box-shadow: 0 3px 12px #0002; }
+h2 { color: #173b63; }
+.network-diagram, .flow { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin: 20px 0; }
+.network-diagram div { padding: 14px 20px; background: #dcecff; border: 2px solid #173b63; border-radius: 10px; }
+.url { background: #17202a; color: #fff; padding: 14px; border-radius: 8px; overflow-x: auto; }
+.parts { display: flex; gap: 10px; flex-wrap: wrap; }
+.parts span { background: #e7f4ea; padding: 8px 12px; border-radius: 8px; }
+.two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.two-column div { padding: 15px; border: 1px solid #ccd6e0; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #bbc7d3; padding: 12px; text-align: left; }
+th { background: #173b63; color: white; }
+footer { text-align: center; padding: 20px; }
+@media (max-width: 650px) { .two-column { grid-template-columns: 1fr; } }

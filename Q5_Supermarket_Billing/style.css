@@ -1,0 +1,8 @@
+body { margin: 0; font-family: Arial; background: #f2f6f2; }
+.bill { width: min(850px, 92%); margin: 50px auto; background: white; padding: 28px; border-radius: 14px; box-shadow: 0 8px 25px #0002; }
+h1 { color: #21633a; }
+.row { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; margin: 10px 0; }
+input { padding: 11px; border: 1px solid #bbc7c0; border-radius: 7px; }
+button { width: 100%; padding: 13px; background: #21633a; color: white; border: 0; border-radius: 7px; margin-top: 15px; cursor: pointer; }
+#billOutput { margin-top: 22px; padding: 20px; background: #f5faf6; border-radius: 8px; line-height: 1.9; }
+@media (max-width: 650px) { .row { grid-template-columns: 1fr; } }

@@ -1,0 +1,6 @@
+body { margin: 0; font-family: Arial; background: #eef4ff; }
+.box { width: min(500px, 90%); margin: 70px auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 8px 25px #0002; }
+h1 { color: #24558c; }
+input { width: 100%; box-sizing: border-box; padding: 12px; margin: 7px 0; border: 1px solid #bbc7d3; border-radius: 7px; }
+button { width: 100%; padding: 12px; margin-top: 10px; border: 0; border-radius: 7px; background: #24558c; color: white; cursor: pointer; }
+#result { margin-top: 20px; padding: 18px; background: #f3f7fb; border-radius: 8px; line-height: 1.8; }
